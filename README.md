@@ -21,14 +21,6 @@ A memorial for my cat, Tharchaw (2017–2025). Family and friends sign in to see
 - A candle to light, and a shared guestbook
 - Works on phones, and respects the "reduce motion" setting
 
-## How it stays private
-
-- The server checks the session before it sends any page, photo, video or guestbook message. Only a short allow-list is open.
-- The password is never stored, only a salted scrypt hash of it.
-- Sessions are signed, HttpOnly cookies that expire after 30 days. A new password signs everyone out.
-- Repeated password guesses are slowed down.
-- The browser never talks to the database. The key stays on the server, and public database access is switched off.
-
 ## Built with
 
 Next.js, React, TypeScript, Motion and Supabase, hosted on Vercel.
